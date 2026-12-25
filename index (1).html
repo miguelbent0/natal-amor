@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Para o meu amor</title>
+<meta name="claude:search" content="Site de Natal romântico para alguém especial, com uma casinha na neve de janelas clicáveis, boneco de neve para montar, cartas com selo e contagem para o Natal.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Great+Vibes&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#7c1030;--vinho2:#560a21;--creme:#fdf3e4;--ouro:#f2b84b;--mata:#14503c;--tinta:#3c1420;--fundo:var(--creme);--txt:var(--tinta);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--fundo:#22101a;--txt:#fdf3e4;color-scheme:dark}}
+:root[data-theme="dark"]{--fundo:#22101a;--txt:#fdf3e4;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{background:var(--fundo);color:var(--txt);font:400 1.05rem/1.65 'DM Sans',sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--vinho2);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--vinho2);display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;padding:12px}
+nav a{color:var(--creme);text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{color:var(--ouro)}
+h1,h2{font-family:Fraunces,serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}
+h1 span,.assina{font-family:'Great Vibes',cursive;font-weight:400;display:block;color:var(--ouro);font-size:1.3em}
+h2{font-size:clamp(1.8rem,6vw,2.8rem);margin-bottom:10px}
+header{background:linear-gradient(#171d4d,#4a2b6b 65%,var(--vinho));color:var(--creme);text-align:center;padding:40px 14px 0;position:relative}
+svg{display:block;width:100%;max-width:640px;margin:10px auto 0}
+.janela{cursor:pointer;fill:#38406e;stroke:#fdf3e4;stroke-width:5;transition:fill .4s}
+.janela.acesa{fill:#ffd56a;filter:drop-shadow(0 0 10px #ffd56a)}
+.neve{position:fixed;top:-20px;color:#fff;text-shadow:0 0 3px #7aa;pointer-events:none;z-index:8;animation:cai linear infinite}
+@keyframes cai{to{transform:translate(50px,108vh) rotate(360deg)}}
+section{max-width:860px;margin:auto;padding:64px 18px;text-align:center}
+.faixa{background:var(--mata);color:var(--creme);max-width:none}
+.doce{height:18px;background:repeating-linear-gradient(45deg,#c81e45 0 16px,#fff 16px 32px)}
+button{font:700 1rem 'DM Sans',sans-serif;cursor:pointer;border:0;border-radius:8px;padding:13px 22px;background:var(--ouro);color:var(--tinta);touch-action:manipulation}
+button:focus-visible,.janela:focus-visible,a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.frase{font:600 1.35rem/1.5 Fraunces,serif;min-height:4.5em;display:grid;place-content:center;max-width:560px;margin:14px auto}
+.fotos{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-top:24px}
+.polar{background:#fff;color:var(--tinta);padding:12px 12px 8px;width:220px;box-shadow:0 10px 24px #0004;rotate:-4deg;transition:.3s}
+.polar:nth-child(2){rotate:3deg}.polar:nth-child(3){rotate:-2deg}
+.polar:hover{rotate:0deg;scale:1.06}
+.polar div{height:200px;display:grid;place-content:center;font-size:5rem;background:linear-gradient(160deg,#ffd0dc,#cfe8ff)}
+.polar p{font:1.7rem 'Great Vibes',cursive}
+#boneco{font-size:4rem;line-height:1.05;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-bottom:14px}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:20px}
+.selo{width:100px;height:100px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0436a,var(--vinho));color:#fff;font-size:2.2rem;box-shadow:0 0 0 7px #a3173f,0 8px 14px #0005}
+#papel{display:none;white-space:pre-line;text-align:left;background:#fffaf0;color:var(--tinta);max-width:520px;margin:30px auto 0;padding:28px;border-radius:4px;box-shadow:0 10px 30px #0004;font:600 1.1rem/1.9 Fraunces,serif;min-height:230px}
+#relogio{font:800 clamp(2rem,9vw,3.6rem) Fraunces,serif;color:var(--ouro)}
+footer{background:var(--vinho2);color:var(--creme);text-align:center;padding:40px 16px}
+@media(prefers-reduced-motion:reduce){.neve{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#casa">Nossa casinha</a><a href="#fotos">Nós dois</a><a href="#boneco-s">Boneco</a><a href="#cartas">Cartas</a><a href="#final">Surpresa</a></nav>
+
+<header id="casa">
+  <h1>Feliz Natal,<span>meu amor</span></h1>
+  <p>Construí uma casinha para nós. Toque nas janelas e acenda cada uma.</p>
+  <svg viewBox="0 0 640 360" role="group" aria-label="Casinha na neve">
+    <circle cx="560" cy="60" r="32" fill="#fff3c4"/>
+    <path d="M0 310Q160 260 330 300T640 290V360H0Z" fill="#c9dcf2"/>
+    <path d="M70 290l55-130 55 130zM470 295l60-150 60 150z" fill="#14503c"/>
+    <rect x="200" y="160" width="240" height="160" fill="#b8324f"/>
+    <rect x="370" y="80" width="32" height="70" fill="#7c1030"/>
+    <path d="M175 170L320 60l145 110z" fill="#560a21"/>
+    <path d="M175 170L320 60l145 110-20 4L320 80 195 174z" fill="#fff"/>
+    <rect x="295" y="245" width="50" height="75" rx="25" fill="#14503c"/>
+    <circle cx="320" cy="245" r="16" fill="none" stroke="#3fa672" stroke-width="9"/>
+    <rect class="janela" x="220" y="190" width="55" height="45"/>
+    <rect class="janela" x="365" y="190" width="55" height="45"/>
+    <rect class="janela" x="220" y="255" width="55" height="45"/>
+    <rect class="janela" x="365" y="255" width="55" height="45"/>
+    <circle class="janela" cx="320" cy="140" r="25"/>
+    <path d="M0 340Q320 295 640 335V360H0Z" fill="#fff"/>
+  </svg>
+</header>
+<div class="doce"></div>
+<section><p class="frase" id="f-casa" aria-live="polite">Cinco janelas, cinco segredos do meu coração.</p></section>
+
+<section class="faixa" id="fotos">
+  <h2>Nós dois</h2>
+  <p>Os momentos que eu quero guardar para sempre.</p>
+  <div class="fotos">
+    <div class="polar"><div>👩‍❤️‍👨</div><p>meu lugar favorito</p></div>
+    <div class="polar"><div>🧸</div><p>minha fofinha</p></div>
+    <div class="polar"><div>🎄</div><p>todos os Natais</p></div>
+  </div>
+</section>
+
+<section id="boneco-s">
+  <h2>Monte nosso boneco de neve</h2>
+  <p>Cada pedacinho vem com um carinho.</p>
+  <div id="boneco" aria-hidden="true"></div>
+  <button id="monta">Colocar um pedacinho</button>
+  <p class="frase" id="f-bon" aria-live="polite">Ele está esperando por você.</p>
+</section>
+<div class="doce"></div>
+
+<section id="cartas">
+  <h2>Três cartas seladas</h2>
+  <p>Quebre um selo para ler.</p>
+  <div class="selos"><button class="selo" aria-label="Carta de Natal">🎄</button><button class="selo" aria-label="Carta sobre você">🌹</button><button class="selo" aria-label="Carta sobre o futuro">💍</button></div>
+  <div id="papel"></div>
+</section>
+
+<section class="faixa" id="final">
+  <h2>Falta pouquinho</h2>
+  <div id="relogio"></div>
+  <p>Mas meu presente eu já tenho.</p>
+  <p class="frase" id="f-fim" aria-live="polite">Quer saber qual é?</p>
+  <button id="surpresa">Abrir a surpresa</button>
+</section>
+<footer><p>Com todo o meu amor, hoje e sempre.</p><span class="assina">Feliz Natal, amor da minha vida</span></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+function floco(txt,dur,atraso){const e=document.createElement('span');e.className='neve';e.textContent=txt;e.style.cssText=`left:${Math.random()*96}vw;animation-duration:${dur}s;animation-delay:${atraso}s;font-size:${10+Math.random()*16}px`;document.body.append(e);return e}
+for(let i=0;i<35;i++)floco('❄',7+Math.random()*9,-Math.random()*15);
+
+// Edite os textos abaixo do seu jeito
+const casa=['Na nossa casinha sempre vai ter abraço te esperando.','Quero dividir com você o café da manhã e as luzinhas de Natal.','Você transforma qualquer lugar em lar.','Nas noites frias, o cobertor e o meu colo são seus.','Meu maior sonho tem você em todos os cômodos.'];
+document.querySelectorAll('.janela').forEach((j,i,todas)=>{j.setAttribute('tabindex',0);j.setAttribute('role','button');j.setAttribute('aria-label','Janela '+(i+1));
+const abre=()=>{j.classList.add('acesa');const n=document.querySelectorAll('.acesa').length;$('#f-casa').textContent=casa[i]+(n===todas.length?' A casa toda acendeu, igual a mim quando te vejo.':'')};
+j.onclick=abre;j.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abre()}}});
+
+const partes=[['⚪','A base é a confiança que temos.'],['⚪','O meio é o carinho de todo dia.'],['🙂','O sorriso é o que você me provoca.'],['🎩','Pronto! Um boneco quase tão fofo quanto você.']];
+let k=0;
+$('#monta').onclick=()=>{if(k===partes.length){k=0;$('#boneco').textContent=''}const d=document.createElement('div');d.textContent=partes[k][0];d.style.fontSize=['6rem','4.6rem','3.6rem','3rem'][k];$('#boneco').prepend(d);$('#f-bon').textContent=partes[k][1];k++;$('#monta').textContent=k===partes.length?'Montar de novo':'Colocar um pedacinho'};
+
+const cartas=['Meu amor,\n\nenquanto o mundo corre atrás de presentes, eu só consigo pensar em como tive sorte de te encontrar. Que este Natal te abrace do jeito que eu queria abraçar agora.\n\nFeliz Natal. ❤️','Você,\n\nque ri do seu jeitinho, que se preocupa com quem ama, que deixa tudo mais bonito sem perceber.\n\nNunca duvide: você é muito especial, e eu admiro cada pedacinho de quem você é.','Para os próximos Natais:\n\nquero montar a árvore com você, brigar de leve pela cor dos enfeites, comer doce antes da ceia e terminar a noite no seu abraço.\n\nTopa? 💍'];
+let digita;
+document.querySelectorAll('.selo').forEach((b,i)=>b.onclick=()=>{clearInterval(digita);const el=$('#papel'),t=Array.from(cartas[i]);let n=0;el.style.display='block';el.textContent='';el.scrollIntoView({block:'nearest',behavior:'smooth'});digita=setInterval(()=>{el.textContent+=t[n++];if(n>=t.length)clearInterval(digita)},28)});
+
+function relogio(){const a=new Date(),natal=new Date(a.getFullYear(),11,25);const s=Math.floor((natal-a)/1000);
+if(s<=0){$('#relogio').textContent='É Natal! 🎄';$('#final h2').textContent='Chegou o dia';return}
+const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);$('#relogio').textContent=(d?d+'d ':'')+`${h}h ${m}min ${s%60}s`}
+relogio();setInterval(relogio,1000);
+
+$('#surpresa').onclick=()=>{$('#f-fim').textContent='É você. Sempre foi você. Eu te amo, amor da minha vida!';for(let i=0;i<60;i++){const e=floco(['💖','🎁','🍬','✨'][i%4],3+Math.random()*3,Math.random());e.style.animationIterationCount=1;e.onanimationend=()=>e.remove()}};
+</script>
+</body>
+</html>
